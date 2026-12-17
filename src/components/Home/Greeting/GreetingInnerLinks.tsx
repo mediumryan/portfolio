@@ -6,7 +6,7 @@ import Link from 'next/link';
 import React from 'react';
 
 const innerLinkButtonStyle =
-  'w-24 border rounded-2xl px-2 py-1 font-bold hover:text-white hover:bg-blue-400 duration-300';
+  'w-24 rounded-full border border-border px-3 py-1.5 font-bold transition-colors duration-300 hover:border-primary hover:bg-primary hover:text-primary-foreground';
 
 export default function GreetingInnerLinks() {
   const setIsOpen = useSetAtom(isHeaderOpenA);

@@ -28,7 +28,7 @@ export default function GoTop() {
 
   return (
     <div
-      className={`fixed bottom-[5%] md:bottom-[10%] right-[5%] cursor-pointer duration-500 origin-center ${
+      className={`fixed bottom-[5%] right-[5%] md:bottom-[10%] cursor-pointer transition-transform duration-500 origin-center ${
         isVisible ? 'scale-100' : 'scale-0'
       }`}
     >
@@ -37,7 +37,7 @@ export default function GoTop() {
           goToTop();
           setIsOpen(false);
         }}
-        className="w-10 h-10 md:w-12 md:h-12 text-blue-400 hover:text-blue-600 duration-300"
+        className="w-10 h-10 md:w-12 md:h-12 text-primary hover:text-primary/70 transition-colors duration-300"
       />
     </div>
   );

@@ -4,7 +4,7 @@ const PRTextStyle = 'leading-loose font-bold';
 
 export default function IntroPR() {
   return (
-    <div className="h-full rounded-md p-2 md:my-24">
+    <div className="h-full p-2 md:my-24">
       <p className={PRTextStyle}>{introPR1}</p>
       <p className={PRTextStyle}>{introPR2}</p>
       <p className={PRTextStyle}>{introPR3}</p>

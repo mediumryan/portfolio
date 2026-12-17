@@ -1,6 +1,6 @@
 import { MdEmail, MdPhone } from 'react-icons/md';
 
-const iconStyle = 'w-6 h-6 text-blue-400';
+const iconStyle = 'w-6 h-6';
 
 export type ContactType = {
   id: number;

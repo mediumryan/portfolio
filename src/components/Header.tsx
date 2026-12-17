@@ -9,10 +9,11 @@ import { BsBox } from 'react-icons/bs';
 import { FaCaretDown } from 'react-icons/fa';
 import { IoCloseCircleSharp } from 'react-icons/io5';
 
-const toggleIconStyle = 'w-6 h-6 text-blue-400 cursor-pointer';
+const toggleIconStyle =
+  'w-6 h-6 text-primary cursor-pointer transition-colors duration-300 hover:text-primary/70';
 
 const listStyle =
-  'text-center font-bold mx-auto my-1 p-1 border-b-2 border-blue-400 duration-300';
+  'text-center font-bold mx-auto my-1 p-1 border-b border-border hover:border-primary hover:text-primary transition-colors duration-300';
 
 export default function Header() {
   const pathName = usePathname();
@@ -26,12 +27,12 @@ export default function Header() {
   return (
     <header
       id="header"
-      className="sticky top-0 py-2 px-4 border-b-2 bg-white z-40"
+      className="sticky top-0 z-40 px-4 py-2 border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80"
     >
       {/* header */}
       <div className="flex items-center justify-between mb-2">
         <Link href="/">
-          <BsBox className={`w-8 h-8 text-blue-400 ml-4`} />
+          <BsBox className="w-8 h-8 ml-4 text-primary" />
         </Link>
         {isOpen ? (
           <IoCloseCircleSharp

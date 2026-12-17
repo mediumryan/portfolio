@@ -12,7 +12,7 @@ interface GoDownProps {
 export default function GoDown({ sectionName }: GoDownProps) {
   const setIsOpen = useSetAtom(isHeaderOpenA);
 
-  const commonStyle = 'w-6 h-6 text-blue-400 animate-bounce';
+  const commonStyle = 'w-6 h-6 text-primary animate-bounce';
 
   const sectionMargin = {
     greeting: 'my-32 md:my-64',

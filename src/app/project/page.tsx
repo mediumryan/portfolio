@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function ProjectPage() {
   return (
-    <div className="flex flex-col items-center p-4 md:w-2/3 md:mx-auto">
+    <div className="container mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 py-8">
       <Title text="Ryan's Projects" />
       <ProjectContent />
     </div>
