@@ -4,7 +4,7 @@ import Image from 'next/image';
 import { FaGithub, FaLocationArrow } from 'react-icons/fa';
 
 const projectOuterLinkStyle =
-  'w-5 h-5 text-gray-500 hover:text-blue-500 hover:scale-110 transition-all duration-300';
+  'w-5 h-5 text-muted-foreground hover:text-primary hover:scale-110 transition-all duration-300';
 
 export default function Projects({
   projectData,
@@ -17,9 +17,9 @@ export default function Projects({
         return (
           <div
             key={`project-${project.id}`}
-            className="flex flex-col bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-300 overflow-hidden border border-gray-100"
+            className="flex flex-col bg-card text-card-foreground rounded-2xl border border-border shadow-sm hover:shadow-md transition-shadow duration-300 overflow-hidden"
           >
-            <div className="relative w-full pt-[60%] sm:pt-[70%] lg:pt-[60%] overflow-hidden bg-gray-50">
+            <div className="relative w-full pt-[60%] sm:pt-[70%] lg:pt-[60%] overflow-hidden bg-muted">
               <Image
                 src={project.image_path}
                 alt={project.title}
@@ -28,11 +28,11 @@ export default function Projects({
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
               />
             </div>
-            <div className="flex flex-col flex-grow p-5 md:p-6 bg-white">
-              <h3 className="text-xl font-bold text-gray-800 mb-2">
+            <div className="flex flex-col flex-grow p-5 md:p-6 bg-card">
+              <h3 className="text-xl font-bold text-foreground mb-2">
                 {project.title}
               </h3>
-              <p className="text-sm text-gray-600 mb-4 flex-grow line-clamp-3">
+              <p className="text-sm text-muted-foreground mb-4 flex-grow line-clamp-3">
                 {project.description}
               </p>
 
@@ -41,7 +41,7 @@ export default function Projects({
                   return (
                     <span
                       key={`project-tag-${tagIndex}`}
-                      className="text-xs font-medium px-2.5 py-1 bg-blue-50 text-blue-600 rounded-full"
+                      className="text-xs font-medium px-2.5 py-1 bg-primary/10 text-primary rounded-full"
                     >
                       #{tagItem}
                     </span>
@@ -49,7 +49,7 @@ export default function Projects({
                 })}
               </div>
 
-              <div className="flex items-center justify-end gap-3 mt-auto pt-4 border-t border-gray-100">
+              <div className="flex items-center justify-end gap-3 mt-auto pt-4 border-t border-border">
                 <a
                   href={project.github_link}
                   target="_blank"

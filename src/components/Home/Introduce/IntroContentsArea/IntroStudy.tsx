@@ -10,20 +10,22 @@ export default function IntroStudy() {
           <div
             key={`intro-study-${study.id}`}
             className={`${
-              study.type === 'degree' ? 'bg-blue-50/30 border-blue-50' : 'bg-gray-50/50 border-gray-100'
+              study.type === 'degree'
+                ? 'bg-primary/5 border-primary/10'
+                : 'bg-muted/50 border-border'
             } border p-5 md:p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow duration-300`}
           >
-            <p className="flex items-center text-lg font-bold text-gray-800 mb-3">
+            <p className="flex items-center text-lg font-bold text-foreground mb-3">
               {study.type === 'degree' ? (
-                <FaUserGraduate className="text-blue-500 mr-3 text-xl" />
+                <FaUserGraduate className="text-primary mr-3 text-xl" />
               ) : (
-                <FaMedal className="text-amber-500 mr-3 text-xl" />
+                <FaMedal className="text-amber-500 dark:text-amber-400 mr-3 text-xl" />
               )}
               {study.main}
             </p>
-            <p className="text-gray-700 font-medium mb-1">{study.sub}</p>
-            <p className="text-sm text-gray-500 mb-4">{study.desc}</p>
-            <div className="flex justify-end text-sm text-gray-400 mt-2 pt-3 border-t border-gray-200/50">
+            <p className="text-foreground font-medium mb-1">{study.sub}</p>
+            <p className="text-sm text-muted-foreground mb-4">{study.desc}</p>
+            <div className="flex justify-end text-sm text-muted-foreground mt-2 pt-3 border-t border-border">
               <span className="font-medium">{study.period}</span>
             </div>
           </div>

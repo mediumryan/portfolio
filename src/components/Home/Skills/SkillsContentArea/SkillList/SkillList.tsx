@@ -3,7 +3,7 @@ import React from 'react';
 import Skill from './Skill';
 
 const skillsTitleStyle =
-  'text-lg md:text-xl font-bold text-gray-800 py-2 mb-4 border-b border-gray-100 flex items-center justify-between';
+  'text-lg md:text-xl font-bold text-foreground py-2 mb-4 border-b border-border flex items-center justify-between';
 
 export default function SkillList() {
   return (

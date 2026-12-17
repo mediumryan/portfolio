@@ -5,7 +5,6 @@ import Introduce from '@/components/Home/Introduce/Introduce';
 import Projects from '@/components/Home/Projects/Projects';
 import Skills from '@/components/Home/Skills/Skills';
 import { Metadata } from 'next';
-import { FaCaretDown } from 'react-icons/fa6';
 
 export const metadata: Metadata = {
   title: "Ryan's Portfolio - Home",
@@ -14,7 +13,7 @@ export const metadata: Metadata = {
 
 export default function Home() {
   return (
-    <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-5xl py-8">
+    <div className="container mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 py-8">
       {/* Greeting */}
       <Greeting />
       <GoDown sectionName="intro" />

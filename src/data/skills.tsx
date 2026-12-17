@@ -20,7 +20,7 @@ import {
 } from 'react-icons/si';
 import { TbSql } from 'react-icons/tb';
 
-const skillsIconStyle = 'w-8 h-8 text-blue-400 hover:rotate-12 duration-300';
+const skillsIconStyle = 'w-8 h-8 text-primary hover:rotate-12 duration-300';
 
 export const skills = [
   {

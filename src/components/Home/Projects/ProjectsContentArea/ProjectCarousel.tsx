@@ -23,7 +23,7 @@ export default function ProjectCarousel({ data }: { data: ProjectsType[] }) {
                 className="pl-4 md:basis-1/2 lg:basis-1/3"
               >
                 <div className="py-2">
-                  <Card className="overflow-hidden border-none shadow-sm hover:shadow-lg transition-all duration-300 rounded-2xl bg-white">
+                  <Card className="overflow-hidden border-none bg-card text-card-foreground rounded-2xl shadow-sm hover:shadow-lg transition-shadow duration-300">
                     <CardContent className="group relative flex aspect-[4/3] w-full items-center justify-center p-0">
                       <Image
                         fill={true}
@@ -33,8 +33,8 @@ export default function ProjectCarousel({ data }: { data: ProjectsType[] }) {
                         alt={item.title}
                       />
                       {/* Overlay */}
-                      <div className="absolute inset-0 bg-white/65 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center p-6 text-center z-10">
-                        <h4 className="text-xl font-bold text-gray-800 mb-4 line-clamp-2">
+                      <div className="absolute inset-0 bg-background/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center p-6 text-center z-10">
+                        <h4 className="text-xl font-bold text-foreground mb-4 line-clamp-2">
                           {item.title}
                         </h4>
                         <div className="flex flex-wrap justify-center items-center gap-2 mb-6">
@@ -42,7 +42,7 @@ export default function ProjectCarousel({ data }: { data: ProjectsType[] }) {
                             return (
                               <span
                                 key={`project-tag-${tagIndex}`}
-                                className="bg-blue-50 text-blue-600 text-xs font-semibold px-3 py-1 rounded-full"
+                                className="bg-primary/10 text-primary text-xs font-semibold px-3 py-1 rounded-full"
                               >
                                 #{tagItem}
                               </span>
@@ -54,7 +54,7 @@ export default function ProjectCarousel({ data }: { data: ProjectsType[] }) {
                             href={item.github_link}
                             target="_blank"
                             rel="noreferrer"
-                            className="text-gray-500 hover:text-blue-600 transition-colors"
+                            className="text-muted-foreground hover:text-primary transition-colors"
                           >
                             <FaGithub className="w-7 h-7 hover:scale-110 transition-transform" />
                           </a>
@@ -62,7 +62,7 @@ export default function ProjectCarousel({ data }: { data: ProjectsType[] }) {
                             href={item.url_link}
                             target="_blank"
                             rel="noreferrer"
-                            className="text-gray-500 hover:text-blue-600 transition-colors"
+                            className="text-muted-foreground hover:text-primary transition-colors"
                           >
                             <FaLocationArrow className="w-7 h-7 hover:scale-110 transition-transform" />
                           </a>
@@ -74,8 +74,8 @@ export default function ProjectCarousel({ data }: { data: ProjectsType[] }) {
               </CarouselItem>
             ))}
           </CarouselContent>
-          <CarouselPrevious className="hidden md:flex -left-12 bg-white hover:bg-blue-50 hover:text-blue-600 border-gray-200" />
-          <CarouselNext className="hidden md:flex -right-12 bg-white hover:bg-blue-50 hover:text-blue-600 border-gray-200" />
+          <CarouselPrevious className="hidden md:flex -left-12 bg-background hover:bg-primary/10 hover:text-primary border-border" />
+          <CarouselNext className="hidden md:flex -right-12 bg-background hover:bg-primary/10 hover:text-primary border-border" />
         </Carousel>
       </div>
     </div>
